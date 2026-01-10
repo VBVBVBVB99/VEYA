@@ -1,0 +1,402 @@
+/* ═══════════════════════════════════════════════════
+   VEYA LUXURY GLASSMORPHISM DESIGN - FULL EDITION
+   ═══════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────────────── */
+/* 1. الأساسيات والخلفية (Base & Background) */
+/* ─────────────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  color: #2c2c2c;
+  background: linear-gradient(135deg, #FFF5F7 0%, #FFFFFF 100%) !important;
+  background-attachment: fixed !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Inter', 'Helvetica', sans-serif !important;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 2. متغيرات التصميم (Design Variables) */
+/* ─────────────────────────────────────────────────── */
+
+:root {
+  /* Glass Effect Variables */
+  --veya-glass: rgba(255, 255, 255, 0.15);
+  --veya-glass-hover: rgba(255, 255, 255, 0.25);
+  --veya-border: rgba(255, 255, 255, 0.4);
+  --veya-blur: 15px;
+  --veya-blur-strong: 20px;
+  
+  /* Color Variables */
+  --veya-pink: #FFF5F7;
+  --veya-rose-gold: #B76E79;
+  --veya-charcoal: #2C2C2C;
+  --veya-gold: #D4AF37;
+  --veya-white: #FFFFFF;
+  --veya-text: #3d3d3d;
+  
+  /* Spacing Variables */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  
+  /* Border Radius */
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --radius-full: 50px;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 3. الهيدر الزجاجي (Glass Header) */
+/* ─────────────────────────────────────────────────── */
+
+header,
+.header,
+.header-wrapper,
+#header-group,
+[class*="header"] {
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(var(--veya-blur-strong)) !important;
+  -webkit-backdrop-filter: blur(var(--veya-blur-strong)) !important;
+  border-bottom: 1px solid var(--veya-border) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+/* Logo Styling */
+.header__logo img {
+  max-height: 60px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Navigation Links */
+.header__menu a,
+.header__nav a {
+  color: var(--veya-text) !important;
+  font-weight: 500;
+  text-decoration: none;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  transition: all 0.3s ease;
+  border-radius: var(--radius-sm);
+}
+
+.header__menu a:hover,
+.header__nav a:hover {
+  background: var(--veya-glass);
+  color: var(--veya-charcoal) !important;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 4. بطاقات المنتجات الزجاجية (Glass Product Cards) */
+/* ─────────────────────────────────────────────────── */
+
+.card,
+.product-card,
+.collection-card,
+[class*="product-card"],
+[class*="card"] {
+  background: var(--veya-glass) !important;
+  backdrop-filter: blur(var(--veya-blur)) !important;
+  -webkit-backdrop-filter: blur(var(--veya-blur)) !important;
+  border: 1px solid var(--veya-border) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05) !important;
+  padding: var(--spacing-md);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+  overflow: hidden;
+}
+
+.card:hover,
+.product-card:hover,
+.collection-card:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  background: var(--veya-glass-hover) !important;
+  box-shadow: 0 15px 40px rgba(255, 182, 193, 0.3) !important;
+  border-color: var(--veya-rose-gold) !important;
+}
+
+/* Product Images */
+.card img,
+.product-card img {
+  border-radius: var(--radius-sm) !important;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img,
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 5. الخطوط والعناوين الفاخرة (Luxury Typography) */
+/* ─────────────────────────────────────────────────── */
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.luxury-font,
+.heading {
+  font-family: 'Playfair Display', 'Georgia', serif !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  color: var(--veya-text) !important;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: var(--spacing-sm);
+}
+
+h1, .h1 { font-size: 3rem; }
+h2, .h2 { font-size: 2.5rem; }
+h3, .h3 { font-size: 2rem; }
+h4, .h4 { font-size: 1.5rem; }
+
+/* ─────────────────────────────────────────────────── */
+/* 6. الأزرار الزجاجية المستديرة (Glass Buttons) */
+/* ─────────────────────────────────────────────────── */
+
+.button,
+.btn,
+button,
+[type="submit"],
+.button--primary,
+.shopify-payment-button__button {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--veya-border) !important;
+  border-radius: var(--radius-full) !important;
+  color: var(--veya-charcoal) !important;
+  padding: 12px 30px !important;
+  font-weight: 600 !important;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.button:hover,
+.btn:hover,
+button:hover,
+[type="submit"]:hover {
+  background: var(--veya-charcoal) !important;
+  color: var(--veya-white) !important;
+  transform: translateY(-2px) scale(1.05) !important;
+  box-shadow: 0 8px 25px rgba(44, 44, 44, 0.3) !important;
+}
+
+/* Secondary Button */
+.button--secondary {
+  background: transparent !important;
+  border: 2px solid var(--veya-rose-gold) !important;
+  color: var(--veya-rose-gold) !important;
+}
+
+.button--secondary:hover {
+  background: var(--veya-rose-gold) !important;
+  color: white !important;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 7. Hero Banner (الصفحة الرئيسية) */
+/* ─────────────────────────────────────────────────── */
+
+.hero,
+.banner,
+[class*="hero"],
+[class*="banner"] {
+  background: var(--veya-glass) !important;
+  backdrop-filter: blur(var(--veya-blur)) !important;
+  border-radius: var(--radius-lg) !important;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  text-align: center;
+  margin: var(--spacing-lg) 0;
+  border: 1px solid var(--veya-border);
+}
+
+.hero__title,
+.banner__heading {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-md);
+  background: linear-gradient(135deg, var(--veya-rose-gold), var(--veya-charcoal));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero__subtitle,
+.banner__text {
+  font-size: 1.2rem;
+  color: var(--veya-text);
+  margin-bottom: var(--spacing-lg);
+  font-weight: 300;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 8. Footer الزجاجي */
+/* ─────────────────────────────────────────────────── */
+
+footer,
+.footer,
+[class*="footer"] {
+  background: var(--veya-glass) !important;
+  backdrop-filter: blur(var(--veya-blur)) !important;
+  border-top: 1px solid var(--veya-border) !important;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.footer__links a {
+  color: var(--veya-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer__links a:hover {
+  color: var(--veya-rose-gold);
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 9. Grid System (نظام الشبكة) */
+/* ─────────────────────────────────────────────────── */
+
+.product-grid,
+.collection-grid,
+[class*="grid"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg);
+}
+
+/* Header Navigation */
+.veya-nav {
+  display: none;
+  align-items: center;
+  margin-left: 24px;
+}
+
+.veya-nav__list {
+  gap: 12px;
+}
+
+.veya-nav__link {
+  color: var(--veya-text) !important;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.veya-nav__link:hover {
+  background: var(--veya-glass);
+  color: var(--veya-charcoal) !important;
+}
+
+/* Show nav on desktop */
+@media screen and (min-width: 990px) {
+  .veya-nav { display: flex; }
+}
+
+/* Mobile tweaks: hide long hero padding on small screens */
+@media (max-width: 480px) {
+  .hero__inner { padding: 0 16px; }
+  .hero__title { font-size: 2rem; }
+}
+
+/* Tablet tweaks */
+@media (max-width: 768px) {
+  .hero__title { font-size: 2.5rem; }
+}
+
+    gap: var(--spacing-md);
+  }
+  
+  h1, .h1 { font-size: 2rem; }
+  h2, .h2 { font-size: 1.75rem; }
+  
+  .hero__title { font-size: 2.5rem; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .product-grid,
+  .collection-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+  
+  .hero,
+  .banner {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .hero__title { font-size: 2rem; }
+  
+  .button {
+    width: 100%;
+    padding: 14px 20px !important;
+  }
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 11. Animations (الحركات) */
+/* ─────────────────────────────────────────────────── */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* ─────────────────────────────────────────────────── */
+/* 12. Utility Classes (فئات مساعدة) */
+/* ─────────────────────────────────────────────────── */
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+
+.glass-effect {
+  background: var(--veya-glass) !important;
+  backdrop-filter: blur(var(--veya-blur)) !important;
+  border: 1px solid var(--veya-border) !important;
+  border-radius: var(--radius-md) !important;
+}
+

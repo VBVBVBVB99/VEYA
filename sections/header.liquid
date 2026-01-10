@@ -208,6 +208,16 @@
       {%- endif -%}
     {%- endif -%}
 
+    <nav class="veya-nav" aria-label="Main navigation">
+      <ul class="veya-nav__list list-menu list-menu--inline">
+        <li class="veya-nav__item"><a href="{{ routes.root_url }}" class="veya-nav__link">Home</a></li>
+        <li class="veya-nav__item"><a href="/collections" class="veya-nav__link">Collections</a></li>
+        <li class="veya-nav__item"><a href="/pages/about-us" class="veya-nav__link">About Us</a></li>
+        <li class="veya-nav__item"><a href="/pages/track-order" class="veya-nav__link">Track Order</a></li>
+        <li class="veya-nav__item"><a href="/pages/contact" class="veya-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+
     <div class="header__icons{% if section.settings.enable_country_selector or section.settings.enable_language_selector %} header__icons--localization header-localization{% endif %}">
       <div class="desktop-localization-wrapper">
         {%- if section.settings.enable_country_selector and localization.available_countries.size > 1 -%}

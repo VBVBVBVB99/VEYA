@@ -1,5 +1,23 @@
 {
   "sections": {
+    "veya_hero": {
+      "type": "veya-hero",
+      "settings": {
+        "heading": "Elevate Your Natural Aura",
+        "subheading": "Luxury beauty essentials curated for the modern woman. Reveal your glow with VEYA.",
+        "button_label": "SHOP COLLECTION",
+        "button_link": "\/collections\/all"
+      }
+    },
+    "veya_about": {
+      "type": "veya-about",
+      "settings": {
+        "heading": "About VEYA",
+        "text_html": "VEYA is your destination for premium beauty tools and skincare essentials. We curate only the finest products to help you reveal your natural radiance.",
+        "cta_label": "Learn More",
+        "cta_link": "\/pages\/about-us"
+      }
+    },
     "image_banner": {
       "type": "image-banner",
       "blocks": {
@@ -78,6 +96,26 @@
       "type": "featured-collection",
       "settings": {
         "title": "Featured products",
+        "heading_size": "h2",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "swipe_on_mobile": false,
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "veya_recommended": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Recommended For You",
         "heading_size": "h2",
         "collection": "all",
         "products_to_show": 8,
